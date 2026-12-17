@@ -1,0 +1,27 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+dist-ssr
+
+# Local env
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Unoptimized root source image (optimized version is tracked in public/mahibalan-profile.jpg)
+/MAHIBALAN G_AI PIC.png
+/Mahibalan_G_Resume.pdf
+
